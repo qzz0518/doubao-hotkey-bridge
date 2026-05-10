@@ -1,0 +1,18 @@
+.DS_Store
+.build/
+.swiftpm/
+Package.resolved
+DerivedData/
+
+# Local build artifacts
+DoubaoHotkeyBridge.app/
+*.app/
+
+# Runtime logs
+logs/
+*.log
+
+# Xcode/user state
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
